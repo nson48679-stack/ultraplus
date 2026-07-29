@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kimson VIP</string>
+    <string name="title_activity_main">Kimson VIP</string>
+    <string name="package_name">com.kimson.vip</string>
+    <string name="custom_url_scheme">com.kimson.vip</string>
+</resources>

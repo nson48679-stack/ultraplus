@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style>body {transition: opacity ease-in 0.2s; } 
+body[unresolved] {opacity: 0; display: block; overflow: hidden; position: relative; } 
+</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <meta name="theme-color" content="#000000">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="./kimson_files/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body { background-color: #050505; color: #fff; font-family: 'Inter', sans-serif; margin: 0; }
+    .app-container { max-width: 500px; margin: 0 auto; min-height: 100vh; display: flex; flex-direction: column; background: #0a0a0c; }
+    .header { padding: 15px; display: flex; align-items: center; justify-content: center; border-bottom: 1px solid rgba(255,255,255,0.05); }
+    .logo { font-size: 20px; font-weight: 900; letter-spacing: 1px; color: #42a5f5; }
+    .logo span { background: #fff; color: #000; padding: 2px 6px; border-radius: 4px; font-size: 12px; margin-left: 5px; vertical-align: middle; }
+    .content { flex: 1; overflow-y: auto; padding-bottom: 30px; }
+    .shop-wrap { padding: 20px; }
+  </style>
+</head>
+<body>
+  <div class="app-container">
+    <div class="header" style="justify-content: center;">
+      <div class="logo">ULTRA PLUS <span>VIP</span></div>
+    </div>
+    <div class="content">
+      <div class="shop-wrap" style="padding-top: 20px;">
+        
+
+    <!-- Back button -->
+    
+
+    <div class="shop-page-title">ULTRA PLUS - STORE</div>
+
+    <!-- Free Key Card -->
+    <div class="shop-freekey-card">
+      <div class="shop-freekey-badge">
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"></path></svg>
+        Miễn Phí
+      </div>
+      <div class="shop-freekey-title">Lấy Key Hôm Nay</div>
+      <div class="shop-freekey-desc">Mỗi ngày bạn cần lấy 1 key mới để sử dụng</div>
+      <div class="shop-freekey-link-row" style="background: transparent; border: none; padding: 0;">
+        <button id="btnGetLink4m" style="width:100%; padding: 14px; background: linear-gradient(135deg, #00e6b4, #00b386); color: #000; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; display: flex; justify-content: center; align-items: center; gap: 8px; font-size: 15px; box-shadow: 0 4px 15px rgba(0,230,180,0.3);" onclick="openLink4mKey()">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> NHẤN VÀO ĐÂY ĐỂ LẤY KEY NGAY
+        </button>
+      </div>
+      <div class="shop-freekey-hint" style="margin-top: 15px;">Key tự động kích hoạt sau khi bạn vượt qua trang xác minh.
+      </div>
+    </div>
+  </div>
+  
+  
+  
+  <script>
+  function generate8HourKey() {
+    const now = Date.now();
+    const expiresAt = now + (8 * 60 * 60 * 1000);
+    const timeBase36 = expiresAt.toString(36).toUpperCase();
+    const checksum = (expiresAt % 1291).toString(36).padStart(2, '0').toUpperCase();
+    return "8HOUR-" + timeBase36 + checksum;
+  }
+
+  function generateVipKey() {
+    const now = Date.now();
+    const expiresAt = now + (24 * 60 * 60 * 1000);
+    const timeBase36 = expiresAt.toString(36);
+    const checksum = (expiresAt % 1291).toString(36).padStart(2, '0');
+    return ("VIP-" + timeBase36 + checksum).toUpperCase();
+  }
+
+  function openLink4mKey() {
+    const key = generate8HourKey();
+    let destUrl = window.location.origin + "/getkey.html";
+    if (!destUrl.startsWith('http')) {
+      destUrl = 'https://kimson.vip/getkey.html';
+    }
+    destUrl += "?received_key=" + key;
+    const API_KEY_NORMAL = "6a3f0b20e89cf358f4731e4d";
+    const link4mUrl = "https://link4m.co/st?api=" + API_KEY_NORMAL + "&url=" + encodeURIComponent(destUrl);
+    window.open(link4mUrl, "_system");
+  }
+
+  function openLink4mVipKey() {
+    const key = generateVipKey();
+    let destUrl = window.location.origin + "/getkey.html";
+    if (!destUrl.startsWith('http')) {
+      destUrl = 'https://kimson.vip/getkey.html';
+    }
+    destUrl += "?received_key=" + key;
+    const API_KEY_VIP = "6a3f0b20e89cf358f4731e4d";
+    const link4mUrl = "https://link4m.co/st?api=" + API_KEY_VIP + "&url=" + encodeURIComponent(destUrl);
+    window.open(link4mUrl, "_system");
+  }
+  </script>
+</body>
+</html>

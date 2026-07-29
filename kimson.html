@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<!-- saved from url=(0052)https://kimson.vip/ -->
+<html lang="vi"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style>body {transition: opacity ease-in 0.2s; } 
+body[unresolved] {opacity: 0; display: block; overflow: hidden; position: relative; } 
+</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+</head>
+
+  
+  <meta name="theme-color" content="#000000">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="./kimson_files/style.css?v=1785334801256">
+
+
+
+<!-- ══════════════════ GLOBAL HEADER ══════════════════ -->
+<header id="global-header">
+  <div class="header-logout" onclick="logoutApp()" style="display: none;" id="headerLogout">
+    <i class="fa-solid fa-right-from-bracket"></i>
+  </div>
+  <div class="header-spacer" id="headerSpacer"></div>
+  <div class="header-brand">
+    <div class="header-brand-text">
+      <span class="hb-main" id="headerBrand">ULTRA PLUS</span>
+      <span class="hb-vip">VIP</span>
+    </div>
+  </div>
+  <img class="header-logo" src="./kimson_files/image_2026050606227efa37f82ae55895230c709fbbed.jpg" onerror="this.style.display=&#39;none&#39;" alt="">
+</header>
+
+<!-- ══════════════════ TAB 1: SPLASH ══════════════════ -->
+<div id="splash" class="tab">
+  <div class="splash-content">
+    <img class="splash-avatar" src="./kimson_files/image_2026050606227efa37f82ae55895230c709fbbed.jpg" onerror="this.style.background=&#39;#1565c0&#39;" alt="">
+    <div class="splash-title">ULTRA PLUS</div>
+
+    <div class="splash-info-box">
+      <div class="splash-check-list">
+        <div class="splash-check-item">
+          <div class="splash-check-icon"><i class="fa-solid fa-check"></i></div>
+          <span class="splash-check-label">Hệ thống bảo mật cấp cao</span>
+        </div>
+        <div class="splash-check-item">
+          <div class="splash-check-icon"><i class="fa-solid fa-check"></i></div>
+          <span class="splash-check-label">Tối ưu hiệu suất game thực chiến</span>
+        </div>
+        <div class="splash-check-item">
+          <div class="splash-check-icon"><i class="fa-solid fa-check"></i></div>
+          <span class="splash-check-label">Chống phát hiện &amp; bypass nâng cao</span>
+        </div>
+      </div>
+      <button class="splash-drop-btn" onclick="toggleDrop()">
+        <span>Xem thông tin chi tiết</span>
+        <span class="splash-drop-arrow" id="dropArrow">▼</span>
+      </button>
+      <div class="splash-drop-panel" id="dropPanel">
+        <div class="sdp-inner">
+          <div class="sdp-row">
+            <div class="sdp-row-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="sdp-row-text">
+              <strong>Antiban 100%</strong>
+              <span>Mã hóa toàn bộ dữ liệu key và phiên đăng nhập</span>
+            </div>
+          </div>
+          <div class="sdp-mini-grid">
+            <div class="sdp-mini">
+              <i class="fa-solid fa-bolt"></i>
+              <div class="sdp-mini-info"><strong>Tốc độ cao</strong><span>Ping &lt; 20ms</span></div>
+            </div>
+            <div class="sdp-mini">
+              <i class="fa-solid fa-eye-slash"></i>
+              <div class="sdp-mini-info"><strong>Ẩn danh</strong><span>Bypass AI</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="splash-loader">
+      <div class="orbit-ring">
+        <div class="orbit-dot"></div>
+        <div class="orbit-dot"></div>
+        <div class="orbit-dot"></div>
+      </div>
+      <div class="splash-timer" id="timerLabel">Đang chuyển hướng…</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ TAB 2: LOGIN ══════════════════ -->
+<div id="login" class="tab active fade-in">
+  <div class="login-wrap">
+
+    <div class="login-card">
+      <div class="login-top">
+        <div class="login-left">
+          <img class="login-logo" src="./kimson_files/image_2026050606227efa37f82ae55895230c709fbbed.jpg" onerror="this.style.background=&#39;#1565c0&#39;" alt="">
+          <div class="login-brand-title" id="brandTitle"><div class="animated-word"><span class="animated-char char-red" style="animation-delay: 0ms;">P</span><span class="animated-char char-glow-red" style="animation-delay: 68ms;">R</span><span class="animated-char char-blue" style="animation-delay: 136ms;">I</span><span class="animated-char char-glow-blue" style="animation-delay: 204ms;">M</span><span class="animated-char char-red" style="animation-delay: 272ms;">E</span><span class="animated-char char-glow-red" style="animation-delay: 340ms;">L</span><span class="animated-char char-blue" style="animation-delay: 408ms;">O</span><span class="animated-char char-glow-blue" style="animation-delay: 476ms;">C</span><span class="animated-char char-red" style="animation-delay: 544ms;">K</span></div><div class="animated-word"><span class="animated-char char-glow-red" style="animation-delay: 650ms;">A</span><span class="animated-char char-blue" style="animation-delay: 718ms;">P</span><span class="animated-char char-glow-blue" style="animation-delay: 786ms;">P</span></div></div>
+        </div>
+        <div class="login-divider"></div>
+        <div class="login-right">
+          <div class="login-right-title">ULTRA PLUS</div>
+          <div class="login-right-desc">Nhập key kích hoạt để truy cập hệ thống tối ưu hóa game chuyên nghiệp.</div>
+          <div class="status-row">
+            <div class="status-dot"></div>
+            <span class="status-text">Server đang hoạt động</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="key-section">
+        <div class="key-input-wrap">
+          <input class="key-input" id="keyInput" type="text" placeholder="Nhập key kích hoạt…" autocomplete="off" spellcheck="false">
+          <button class="eye-btn" id="eyeBtn" type="button"><i class="fa-solid fa-eye" id="eyeIcon"></i></button>
+        </div>
+        <div class="caps-warn" id="capsWarn">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          <span>Caps Lock đang bật</span>
+        </div>
+        <div class="key-status-box idle" id="keyStatusBox">
+          <div class="key-spinner"><div class="key-spinner-ring"></div></div>
+          <i class="fa-solid fa-key key-status-icon" id="keyStatusIcon"></i>
+          <div class="key-status-text">
+            <strong id="keyStatusTitle">Chưa nhập key</strong>
+            <span id="keyStatusDesc">Vui lòng nhập đúng key kích hoạt. Key phân biệt chữ hoa / thường.</span>
+          </div>
+        </div>
+        <button id="btnLogin" style="width: 100%; margin-top: 15px; padding: 14px; font-weight: bold; background: linear-gradient(135deg, #0d47a1, #1976d2); color: white; border: none; border-radius: 8px; cursor: pointer; text-transform: uppercase; font-size: 15px; box-shadow: 0 4px 15px rgba(13,71,161,0.3);" onclick="handleLoginClick()">
+          <i class="fa-solid fa-arrow-right-to-bracket" style="margin-right: 8px;"></i> Đăng Nhập
+        </button>
+      </div>
+    </div>
+
+    <div class="feature-list-wrap">
+      <div class="feature-list">
+        <div class="feature-item">
+          <div class="fi-check-col"><div class="fi-check-circle"><i class="fa-solid fa-check"></i></div></div>
+          <div class="fi-sep"></div>
+          <div class="fi-text-col">
+            <div class="fi-title">Bảo mật cao cấp</div>
+            <div class="fi-inner-sep"></div>
+            <div class="fi-desc">Mã hóa key end-to-end, xác thực tức thời, chống rò rỉ dữ liệu.</div>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="fi-check-col"><div class="fi-check-circle"><i class="fa-solid fa-check"></i></div></div>
+          <div class="fi-sep"></div>
+          <div class="fi-text-col">
+            <div class="fi-title">Hiệu suất ổn định</div>
+            <div class="fi-inner-sep"></div>
+            <div class="fi-desc">Kết nối server tốc độ cao, độ trễ thấp, không giật lag.</div>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="fi-check-col"><div class="fi-check-circle"><i class="fa-solid fa-check"></i></div></div>
+          <div class="fi-sep"></div>
+          <div class="fi-text-col">
+            <div class="fi-title">Chống phát hiện</div>
+            <div class="fi-inner-sep"></div>
+            <div class="fi-desc">Hệ thống bypass nâng cao, an toàn tài khoản tuyệt đối.</div>
+          </div>
+        </div>
+
+        <!-- Item 4: Mua Key -->
+        <div class="feature-item">
+          <div class="fi-check-col">
+            <div class="fi-check-circle">
+              <i class="fa-solid fa-check"></i>
+            </div>
+          </div>
+          <div class="fi-sep"></div>
+          <div class="fi-text-col">
+            <div class="fi-title">Lấy Key Kích Hoạt</div>
+            <div class="fi-inner-sep"></div>
+            <div class="fi-desc">Nhận key sử dụng miễn phí hàng ngày để đăng nhập ứng dụng.</div>
+          </div>
+          <div class="fi-buy-btn" onclick="window.open(window.location.origin + '/store.html', '_system')">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 2L3 6V20C3 21.1 3.9 22 5 22H19C20.1 22 21 21.1 21 20V6L18 2H6Z" stroke="rgba(255,255,255,0.65)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+              <line x1="3" y1="6" x2="21" y2="6" stroke="rgba(255,255,255,0.65)" stroke-width="1.8"></line>
+              <path d="M16 10C16 12.209 14.209 14 12 14C9.791 14 8 12.209 8 10" stroke="rgba(255,255,255,0.65)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <span class="fi-buy-btn-label">Lấy Key</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══════════════════ TAB 3.5: SHOP ══════════════════ -->
+<div id="shop" class="tab">
+  <div class="shop-wrap">
+
+    <!-- Back button -->
+    <div class="shop-back-btn" onclick="showTab(&#39;login&#39;)">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none">
+        <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="rgba(255,255,255,0.5)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+      </svg>
+      Quay lại
+    </div>
+
+    <div class="shop-page-title">ULTRA PLUS - STORE</div>
+
+    <!-- Free Key Card -->
+    <div class="shop-freekey-card">
+      <div class="shop-freekey-badge">
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"></path></svg>
+        Miễn Phí
+      </div>
+      <div class="shop-freekey-title">Lấy Key Hôm Nay</div>
+      <div class="shop-freekey-desc">Mỗi ngày bạn cần lấy 1 key mới để sử dụng</div>
+      <div class="shop-freekey-link-row" style="background: transparent; border: none; padding: 0;">
+        <button id="btnGetLink4m" style="width:100%; padding: 14px; background: linear-gradient(135deg, #00e6b4, #00b386); color: #000; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; display: flex; justify-content: center; align-items: center; gap: 8px; font-size: 15px; box-shadow: 0 4px 15px rgba(0,230,180,0.3);" onclick="openLink4mKey()">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> NHẤN VÀO ĐÂY ĐỂ LẤY KEY NGAY
+        </button>
+      </div>
+      <div class="shop-freekey-hint" style="margin-top: 15px;">Key tự động kích hoạt sau khi bạn vượt qua trang xác minh.</div>
+    </div>
+
+    
+
+    <!-- Admin Card -->
+    <div class="shop-admin-card">
+      <div class="shop-admin-header">
+        <img class="shop-admin-avatar" src="./kimson_files/kimson_avatar.jpg" onerror="this.style.background=&#39;#1565c0&#39;" alt="Kim Sơn">
+        <div class="shop-admin-info">
+          <div class="shop-admin-name">Kim Sơn</div>
+          <div class="shop-admin-role">ULTRA PLUS Developer</div>
+          <div class="shop-admin-verified">
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none">
+              <path d="M9 12L11 14L15 10" stroke="#69f0ae" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+              <circle cx="12" cy="12" r="9" stroke="#69f0ae" stroke-width="1.5"></circle>
+            </svg>
+            Đã xác minh
+          </div>
+        </div>
+      </div>
+      <div class="shop-admin-body">
+        <div class="shop-admin-desc">
+          Nhà phát triển chính thức của ULTRA PLUS. Hỗ trợ 24/7, giải đáp mọi thắc mắc về
+          key kích hoạt, cài đặt và cập nhật phiên bản mới nhất. Mua key uy tín, giao ngay tức thì.
+        </div>
+        <div class="shop-admin-socials">
+          <a class="shop-social-link" href="https://www.tiktok.com/@kimson.live" target="_blank" onclick="playTick();">
+            <img class="shop-social-icon" src="./kimson_files/tiktok.png" onerror="this.style.display=&#39;none&#39;" alt="TikTok">
+            <span class="shop-social-name">TikTok</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- About card -->
+    <div class="shop-about-card">
+      <div class="shop-about-title">Về ULTRA PLUS</div>
+      <div class="shop-about-desc">
+        ULTRA PLUS là phần mềm hỗ trợ game được phát triển bởi đội ngũ kỹ sư chuyên nghiệp,
+        tập trung vào trải nghiệm người dùng và bảo mật tài khoản tuyệt đối. Chúng tôi cam kết
+        cập nhật liên tục theo từng phiên bản game mới, đảm bảo tính ổn định và hiệu quả cao nhất.
+        Mọi dữ liệu người dùng được mã hóa và bảo vệ theo tiêu chuẩn cao nhất.
+      </div>
+      <div class="shop-about-tags">
+        <span class="shop-about-tag">#FreeFire</span>
+        <span class="shop-about-tag">#FreeFireMAX</span>
+        <span class="shop-about-tag">#GameTool</span>
+        <span class="shop-about-tag">#AntiLag</span>
+        <span class="shop-about-tag">#VIPKey</span>
+        <span class="shop-about-tag">#ULTRAPLUS</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══════════════════ TAB 3: MAIN APP ══════════════════ -->
+<div id="app" class="tab">
+  <div class="app-wrap">
+<div id="appTabNormal" style="display: block; width: 100%;">
+
+
+    
+    
+
+    <div class="app-page-title" style="margin-top: 50px;">ULTRA PLUS</div>
+
+    <!-- Chart card -->
+    <div class="chart-card">
+      <!-- Falling green particles -->
+      <canvas id="particleCanvas"></canvas>
+
+      <div class="chart-inner">
+        <!-- Header -->
+        <div class="chart-header">
+          <span class="chart-title">Thông Số Hệ Thống</span>
+          <div class="chart-stats-row">
+            <div class="chart-stat">CPU&nbsp;<span id="cpuVal">--</span></div>
+            <div class="chart-stat">RAM&nbsp;<span id="ramVal">--</span></div>
+            <div class="chart-stat">PING&nbsp;<span id="pingVal">--</span></div>
+          </div>
+        </div>
+
+        <!-- Live chart -->
+        <canvas id="chartCanvas" height="140"></canvas>
+
+        <!-- Metric bar -->
+        <div class="chart-metrics">
+          <div class="chart-metric-item">
+            <div class="cm-label">CPU</div>
+            <div class="cm-value" id="cmCpu">0%</div>
+          </div>
+          <div class="chart-metric-item">
+            <div class="cm-label">RAM</div>
+            <div class="cm-value orange" id="cmRam">0%</div>
+          </div>
+          <div class="chart-metric-item">
+            <div class="cm-label">PING</div>
+            <div class="cm-value green" id="cmPing">0ms</div>
+          </div>
+        </div>
+
+        <!-- 2 Function buttons -->
+        <div class="func-btn-row">
+
+          <!-- Rocket button -->
+          <div class="func-btn" id="btnRocket" onclick="toggleFunc(&#39;rocket&#39;)">
+            <div class="func-loading-ring"></div>
+            <div class="func-online-dot"></div>
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2C12 2 6.5 6.5 6.5 13C6.5 16.038 8.462 18.5 12 18.5C15.538 18.5 17.5 16.038 17.5 13C17.5 6.5 12 2 12 2Z" stroke="#42a5f5" stroke-width="1.5" stroke-linejoin="round"></path>
+              <circle cx="12" cy="13" r="2" fill="#42a5f5"></circle>
+              <path d="M8.5 18L6 22" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M15.5 18L18 22" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M12 18.5V22" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+            <div class="func-btn-label" id="labelRocket">Tăng Tốc</div>
+            <div class="func-btn-status" id="statusRocket">TẮT</div>
+          </div>
+
+          <!-- CPU button -->
+          <div class="func-btn" id="btnCpu" onclick="toggleFunc(&#39;cpu&#39;)">
+            <div class="func-loading-ring"></div>
+            <div class="func-online-dot"></div>
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="7" y="7" width="10" height="10" rx="2" stroke="#42a5f5" stroke-width="1.5"></rect>
+              <path d="M9 7V5M12 7V5M15 7V5" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M9 19V17M12 19V17M15 19V17" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M7 9H5M7 12H5M7 15H5" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M19 9H17M19 12H17M19 15H17" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+              <rect x="9.5" y="9.5" width="5" height="5" rx="1" fill="#42a5f5" opacity="0.35"></rect>
+            </svg>
+            <div class="func-btn-label" id="labelCpu">Tối Ưu CPU</div>
+            <div class="func-btn-status" id="statusCpu">TẮT</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+         NEW: FEATURES PANEL — 7 chức năng
+    ════════════════════════════════════════ -->
+    <div class="features-panel">
+      <!-- Red falling particles background -->
+      <canvas id="featParticleCanvas"></canvas>
+
+      <!-- Panel header -->
+      <div class="features-panel-header">
+        <div class="features-panel-header-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2C12 2 5 7.5 5 14C5 17.866 8.134 21 12 21C15.866 21 19 17.866 19 14C19 7.5 12 2 12 2Z" stroke="#42a5f5" stroke-width="1.8" stroke-linejoin="round"></path>
+            <circle cx="12" cy="14" r="2.5" fill="#42a5f5"></circle>
+            <path d="M9 20L7 23" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+            <path d="M15 20L17 23" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+            <path d="M12 21V23" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+        </div>
+        <span class="features-panel-title">FUNCTION PERIUMLOCK</span>
+        <span class="features-panel-badge">SUPER</span>
+      </div>
+
+      <!-- 7 feature rows -->
+      <div class="feat-list">
+
+        <!-- Feature 1: Tăng FPS -->
+        <div class="feat-item" id="feat-0">
+          <label class="feat-switch">
+            <input type="checkbox" onchange="toggleFeat(0, this)">
+            <div class="feat-switch-track"></div>
+            <div class="feat-switch-thumb"></div>
+          </label>
+          <div class="feat-text">
+            <div class="feat-name">BOOST PERIUM</div>
+            <div class="feat-desc">Boost khung hình cực đỉnh, giảm render load, gameplay mượt mà tối đa.</div>
+          </div>
+          <div class="feat-status-tag" id="feat-tag-0">TẮT</div>
+          <div class="feat-icon">
+            <!-- Rocket SVG -->
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2C12 2 6.5 6.5 6.5 13C6.5 16.038 8.462 18.5 12 18.5C15.538 18.5 17.5 16.038 17.5 13C17.5 6.5 12 2 12 2Z" stroke="#42a5f5" stroke-width="1.5" stroke-linejoin="round"></path>
+              <circle cx="12" cy="13" r="2" fill="#42a5f5"></circle>
+              <path d="M8.5 18L6 22" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M15.5 18L18 22" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M12 18.5V22" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Feature 2: Chống Lag -->
+        <div class="feat-item" id="feat-1">
+          <label class="feat-switch">
+            <input type="checkbox" onchange="toggleFeat(1, this)">
+            <div class="feat-switch-track"></div>
+            <div class="feat-switch-thumb"></div>
+          </label>
+          <div class="feat-text">
+            <div class="feat-name">FIX LAG</div>
+            <div class="feat-desc">Tối ưu mạng, giảm ping tức thì, loại bỏ lag đột ngột trong trận đấu.</div>
+          </div>
+          <div class="feat-status-tag" id="feat-tag-1">TẮT</div>
+          <div class="feat-icon">
+            <!-- Rocket SVG -->
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2C12 2 6.5 6.5 6.5 13C6.5 16.038 8.462 18.5 12 18.5C15.538 18.5 17.5 16.038 17.5 13C17.5 6.5 12 2 12 2Z" stroke="#42a5f5" stroke-width="1.5" stroke-linejoin="round"></path>
+              <circle cx="12" cy="13" r="2" fill="#42a5f5"></circle>
+              <path d="M8.5 18L6 22" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M15.5 18L18 22" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M12 18.5V22" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Feature 3: Auto Aim -->
+        <div class="feat-item" id="feat-2">
+          <label class="feat-switch">
+            <input type="checkbox" onchange="toggleFeat(2, this)">
+            <div class="feat-switch-track"></div>
+            <div class="feat-switch-thumb"></div>
+          </label>
+          <div class="feat-text">
+            <div class="feat-name">AIMLOCK PRO</div>
+            <div class="feat-desc">Hệ thống auto-aim thông minh, khoá mục tiêu cực nhanh, headshot tối đa.</div>
+          </div>
+          <div class="feat-status-tag" id="feat-tag-2">TẮT</div>
+          <div class="feat-icon">
+            <!-- Skull SVG -->
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 3C8.134 3 5 6.134 5 10C5 12.386 6.19 14.496 8 15.8V18H10V16H14V18H16V15.8C17.81 14.496 19 12.386 19 10C19 6.134 15.866 3 12 3Z" stroke="#ef5350" stroke-width="1.5" stroke-linejoin="round"></path>
+              <circle cx="9.5" cy="10" r="1.5" fill="#ef5350"></circle>
+              <circle cx="14.5" cy="10" r="1.5" fill="#ef5350"></circle>
+              <path d="M10 18H14V21H10V18Z" stroke="#ef5350" stroke-width="1.3" stroke-linejoin="round"></path>
+              <path d="M11 19.5H13" stroke="#ef5350" stroke-width="1" stroke-linecap="round"></path>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Feature 4: Chống Phát Hiện -->
+        <div class="feat-item" id="feat-3">
+          <label class="feat-switch">
+            <input type="checkbox" onchange="toggleFeat(3, this)">
+            <div class="feat-switch-track"></div>
+            <div class="feat-switch-thumb"></div>
+          </label>
+          <div class="feat-text">
+            <div class="feat-name">AOTU AIM</div>
+            <div class="feat-desc">Khi kéo tâm tỉ lệ ghim đầu sẽ càng tăng , chơi càng lâu aim càng ghim mạnh.</div>
+          </div>
+          <div class="feat-status-tag" id="feat-tag-3">TẮT</div>
+          <div class="feat-icon">
+            <!-- Skull SVG -->
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 3C8.134 3 5 6.134 5 10C5 12.386 6.19 14.496 8 15.8V18H10V16H14V18H16V15.8C17.81 14.496 19 12.386 19 10C19 6.134 15.866 3 12 3Z" stroke="#ef5350" stroke-width="1.5" stroke-linejoin="round"></path>
+              <circle cx="9.5" cy="10" r="1.5" fill="#ef5350"></circle>
+              <circle cx="14.5" cy="10" r="1.5" fill="#ef5350"></circle>
+              <path d="M10 18H14V21H10V18Z" stroke="#ef5350" stroke-width="1.3" stroke-linejoin="round"></path>
+              <path d="M11 19.5H13" stroke="#ef5350" stroke-width="1" stroke-linecap="round"></path>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Feature 5: Hack Bản Đồ -->
+        <div class="feat-item" id="feat-4">
+          <label class="feat-switch">
+            <input type="checkbox" onchange="toggleFeat(4, this)">
+            <div class="feat-switch-track"></div>
+            <div class="feat-switch-thumb"></div>
+          </label>
+          <div class="feat-text">
+            <div class="feat-name">SENSI PRIME</div>
+            <div class="feat-desc">Cảm biến nhạy màn hình trở nên nhanh chóng hơn khi kéo tâm.</div>
+          </div>
+          <div class="feat-status-tag" id="feat-tag-4">TẮT</div>
+          <div class="feat-icon">
+            <!-- Skull SVG -->
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 3C8.134 3 5 6.134 5 10C5 12.386 6.19 14.496 8 15.8V18H10V16H14V18H16V15.8C17.81 14.496 19 12.386 19 10C19 6.134 15.866 3 12 3Z" stroke="#ef5350" stroke-width="1.5" stroke-linejoin="round"></path>
+              <circle cx="9.5" cy="10" r="1.5" fill="#ef5350"></circle>
+              <circle cx="14.5" cy="10" r="1.5" fill="#ef5350"></circle>
+              <path d="M10 18H14V21H10V18Z" stroke="#ef5350" stroke-width="1.3" stroke-linejoin="round"></path>
+              <path d="M11 19.5H13" stroke="#ef5350" stroke-width="1" stroke-linecap="round"></path>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Feature 6: Tăng Sát Thương -->
+        <div class="feat-item" id="feat-5">
+          <label class="feat-switch">
+            <input type="checkbox" onchange="toggleFeat(5, this)">
+            <div class="feat-switch-track"></div>
+            <div class="feat-switch-thumb"></div>
+          </label>
+          <div class="feat-text">
+            <div class="feat-name">RECOIL PECHK</div>
+            <div class="feat-desc">Giảm thiểu rung tâm khi kéo tâm , hiệu quả nhanh chóng.</div>
+          </div>
+          <div class="feat-status-tag" id="feat-tag-5">TẮT</div>
+          <div class="feat-icon">
+            <!-- Rocket SVG -->
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2C12 2 6.5 6.5 6.5 13C6.5 16.038 8.462 18.5 12 18.5C15.538 18.5 17.5 16.038 17.5 13C17.5 6.5 12 2 12 2Z" stroke="#42a5f5" stroke-width="1.5" stroke-linejoin="round"></path>
+              <circle cx="12" cy="13" r="2" fill="#42a5f5"></circle>
+              <path d="M8.5 18L6 22" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M15.5 18L18 22" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M12 18.5V22" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Feature 7: Bảo Vệ Tài Khoản -->
+        <div class="feat-item" id="feat-6">
+          <label class="feat-switch">
+            <input type="checkbox" onchange="toggleFeat(6, this)">
+            <div class="feat-switch-track"></div>
+            <div class="feat-switch-thumb"></div>
+          </label>
+          <div class="feat-text">
+            <div class="feat-name">PUIS ULTRA PLUS</div>
+            <div class="feat-desc">Hỗ trợ tỉ lệ kéo tâm súng và di chuyển theo địch cực mạnh.</div>
+          </div>
+          <div class="feat-status-tag" id="feat-tag-6">TẮT</div>
+          <div class="feat-icon">
+            <!-- Rocket SVG -->
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2C12 2 6.5 6.5 6.5 13C6.5 16.038 8.462 18.5 12 18.5C15.538 18.5 17.5 16.038 17.5 13C17.5 6.5 12 2 12 2Z" stroke="#42a5f5" stroke-width="1.5" stroke-linejoin="round"></path>
+              <circle cx="12" cy="13" r="2" fill="#42a5f5"></circle>
+              <path d="M8.5 18L6 22" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M15.5 18L18 22" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M12 18.5V22" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CODER CONSOLE PANEL — bên dưới 7 chức năng -->
+      <div class="coder-panel" id="coderPanel">
+        <!-- Top bar -->
+        <div class="coder-topbar">
+          <div class="coder-topbar-dots">
+            <div class="coder-dot"></div>
+            <div class="coder-dot"></div>
+            <div class="coder-dot"></div>
+          </div>
+          <span class="coder-topbar-title">CHEAT ENGINE v2.4 — LOG OUTPUT</span>
+          <!-- Terminal SVG icon -->
+          <svg class="coder-topbar-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="3" width="20" height="16" rx="2" stroke="#42a5f5" stroke-width="1.5"></rect>
+            <path d="M6 8L10 12L6 16" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M12 16H18" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+          <div class="coder-status-led" id="coderLed"></div>
+        </div>
+        <!-- Code body -->
+        <div class="coder-body" id="coderBody">
+          <div class="coder-idle" id="coderIdle">
+            <svg class="coder-idle-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="3" width="20" height="16" rx="2" stroke="#42a5f5" stroke-width="1.5"></rect>
+              <path d="M6 8L10 12L6 16" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M12 16H18" stroke="#42a5f5" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+            <span class="coder-idle-text">// Bật chức năng để khởi động module...<span class="coder-cursor"></span></span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ═══════════════════════════════════════
+         2 ACTION SETTING BOXES
+    ════════════════════════════════════════ -->
+    <div class="action-boxes-wrap">
+
+      <!-- Action Box 1: Tối Ưu Bộ Nhớ -->
+      <div class="action-box" id="actionBox0">
+        <canvas class="action-box-canvas" id="actionCanvas0"></canvas>
+        <div class="action-box-inner">
+          <!-- Spinning gear icon -->
+          <div class="action-gear-wrap">
+            <svg class="action-gear-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 15C13.6569 15 15 13.6569 15 12C15 10.3431 13.6569 9 12 9C10.3431 9 9 10.3431 9 12C9 13.6569 10.3431 15 12 15Z" stroke="#42a5f5" stroke-width="1.5"></path>
+              <path d="M19.4 15C19.2669 15.3016 19.2272 15.6362 19.286 15.9606C19.3448 16.285 19.4995 16.5843 19.73 16.82L19.79 16.88C19.976 17.0657 20.1235 17.2863 20.2241 17.5291C20.3248 17.7719 20.3766 18.0322 20.3766 18.295C20.3766 18.5578 20.3248 18.8181 20.2241 19.0609C20.1235 19.3037 19.976 19.5243 19.79 19.71C19.6043 19.896 19.3837 20.0435 19.1409 20.1441C18.8981 20.2448 18.6378 20.2966 18.375 20.2966C18.1122 20.2966 17.8519 20.2448 17.6091 20.1441C17.3663 20.0435 17.1457 19.896 16.96 19.71L16.9 19.65C16.6643 19.4195 16.365 19.2648 16.0406 19.206C15.7162 19.1472 15.3816 19.1869 15.08 19.32C14.7842 19.4468 14.532 19.6572 14.3543 19.9255C14.1766 20.1938 14.0813 20.5082 14.08 20.83V21C14.08 21.5304 13.8693 22.0391 13.4942 22.4142C13.1191 22.7893 12.6104 23 12.08 23C11.5496 23 11.0409 22.7893 10.6658 22.4142C10.2907 22.0391 10.08 21.5304 10.08 21V20.91C10.0723 20.579 9.96512 20.258 9.77251 19.9887C9.5799 19.7194 9.31074 19.5143 9 19.4C8.69838 19.2669 8.36381 19.2272 8.03941 19.286C7.71502 19.3448 7.41568 19.4995 7.18 19.73L7.12 19.79C6.93425 19.976 6.71368 20.1235 6.47088 20.2241C6.22808 20.3248 5.96783 20.3766 5.705 20.3766C5.44217 20.3766 5.18192 20.3248 4.93912 20.2241C4.69632 20.1235 4.47575 19.976 4.29 19.79C4.10405 19.6043 3.95653 19.3837 3.85588 19.1409C3.75523 18.8981 3.70343 18.6378 3.70343 18.375C3.70343 18.1122 3.75523 17.8519 3.85588 17.6091C3.95653 17.3663 4.10405 17.1457 4.29 16.96L4.35 16.9C4.58054 16.6643 4.73519 16.365 4.794 16.0406C4.85282 15.7162 4.81312 15.3816 4.68 15.08C4.55324 14.7842 4.34276 14.532 4.07447 14.3543C3.80618 14.1766 3.49179 14.0813 3.17 14.08H3C2.46957 14.08 1.96086 13.8693 1.58579 13.4942C1.21071 13.1191 1 12.6104 1 12.08C1 11.5496 1.21071 11.0409 1.58579 10.6658C1.96086 10.2907 2.46957 10.08 3 10.08H3.09C3.42099 10.0723 3.742 9.96512 4.0113 9.77251C4.28059 9.5799 4.48572 9.31074 4.6 9C4.73312 8.69838 4.77282 8.36381 4.714 8.03941C4.65519 7.71502 4.50054 7.41568 4.27 7.18L4.21 7.12C4.02405 6.93425 3.87653 6.71368 3.77588 6.47088C3.67523 6.22808 3.62343 5.96783 3.62343 5.705C3.62343 5.44217 3.67523 5.18192 3.77588 4.93912C3.87653 4.69632 4.02405 4.47575 4.21 4.29C4.39575 4.10405 4.61632 3.95653 4.85912 3.85588C5.10192 3.75523 5.36217 3.70343 5.625 3.70343C5.88783 3.70343 6.14808 3.75523 6.39088 3.85588C6.63368 3.95653 6.85425 4.10405 7.04 4.29L7.1 4.35C7.33568 4.58054 7.63502 4.73519 7.95941 4.794C8.28381 4.85282 8.61838 4.81312 8.92 4.68H9C9.29577 4.55324 9.54802 4.34276 9.72569 4.07447C9.90337 3.80618 9.99872 3.49179 10 3.17V3C10 2.46957 10.2107 1.96086 10.5858 1.58579C10.9609 1.21071 11.4696 1 12 1C12.5304 1 13.0391 1.21071 13.4142 1.58579C13.7893 1.96086 14 2.46957 14 3V3.09C14.0013 3.41179 14.0966 3.72618 14.2743 3.99447C14.452 4.26276 14.7042 4.47324 15 4.6C15.3016 4.73312 15.6362 4.77282 15.9606 4.714C16.285 4.65519 16.5843 4.50054 16.82 4.27L16.88 4.21C17.0657 4.02405 17.2863 3.87653 17.5291 3.77588C17.7719 3.67523 18.0322 3.62343 18.295 3.62343C18.5578 3.62343 18.8181 3.67523 19.0609 3.77588C19.3037 3.87653 19.5243 4.02405 19.71 4.21C19.896 4.39575 20.0435 4.61632 20.1441 4.85912C20.2448 5.10192 20.2966 5.36217 20.2966 5.625C20.2966 5.88783 20.2448 6.14808 20.1441 6.39088C20.0435 6.63368 19.896 6.85425 19.71 7.04L19.65 7.1C19.4195 7.33568 19.2648 7.63502 19.206 7.95941C19.1472 8.28381 19.1869 8.61838 19.32 8.92V9C19.4468 9.29577 19.6572 9.54802 19.9255 9.72569C20.1938 9.90337 20.5082 9.99872 20.83 10H21C21.5304 10 22.0391 10.2107 22.4142 10.5858C22.7893 10.9609 23 11.4696 23 12C23 12.5304 22.7893 13.0391 22.4142 13.4142C22.0391 13.7893 21.5304 14 21 14H20.91C20.5882 14.0013 20.2738 14.0966 20.0055 14.2743C19.7372 14.452 19.5268 14.7042 19.4 15Z" stroke="#42a5f5" stroke-width="1.5"></path>
+            </svg>
+          </div>
+          <!-- Text -->
+          <div class="action-text">
+            <div class="action-title">Tối Ưu Bộ Nhớ RAM</div>
+            <div class="action-desc">Dọn dẹp cache, giải phóng RAM tức thời, tăng tốc toàn bộ hệ thống game lên tối đa.</div>
+          </div>
+          <!-- Action button -->
+          <div class="action-btn" id="actionBtn0" onclick="toggleActionBtn(0)">
+            <span class="action-btn-rocket">
+              <!-- Rocket icon -->
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C12 2 6.5 6.5 6.5 13C6.5 16.038 8.462 18.5 12 18.5C15.538 18.5 17.5 16.038 17.5 13C17.5 6.5 12 2 12 2Z" stroke="#42a5f5" stroke-width="1.8" stroke-linejoin="round"></path>
+                <circle cx="12" cy="13" r="2" fill="#42a5f5"></circle>
+                <path d="M8.5 18L6 22" stroke="#42a5f5" stroke-width="1.8" stroke-linecap="round"></path>
+                <path d="M15.5 18L18 22" stroke="#42a5f5" stroke-width="1.8" stroke-linecap="round"></path>
+                <path d="M12 18.5V22" stroke="#42a5f5" stroke-width="1.8" stroke-linecap="round"></path>
+              </svg>
+            </span>
+            <span class="action-btn-check">
+              <!-- Check icon -->
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 13L9 17L19 7" stroke="#42a5f5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+            <span class="action-btn-label" id="actionBtnLabel0">Kích Hoạt</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Box 2: Tăng Tốc Mạng -->
+      <div class="action-box" id="actionBox1">
+        <canvas class="action-box-canvas" id="actionCanvas1"></canvas>
+        <div class="action-box-inner">
+          <!-- Spinning gear icon -->
+          <div class="action-gear-wrap">
+            <svg class="action-gear-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 15C13.6569 15 15 13.6569 15 12C15 10.3431 13.6569 9 12 9C10.3431 9 9 10.3431 9 12C9 13.6569 10.3431 15 12 15Z" stroke="#42a5f5" stroke-width="1.5"></path>
+              <path d="M19.4 15C19.2669 15.3016 19.2272 15.6362 19.286 15.9606C19.3448 16.285 19.4995 16.5843 19.73 16.82L19.79 16.88C19.976 17.0657 20.1235 17.2863 20.2241 17.5291C20.3248 17.7719 20.3766 18.0322 20.3766 18.295C20.3766 18.5578 20.3248 18.8181 20.2241 19.0609C20.1235 19.3037 19.976 19.5243 19.79 19.71C19.6043 19.896 19.3837 20.0435 19.1409 20.1441C18.8981 20.2448 18.6378 20.2966 18.375 20.2966C18.1122 20.2966 17.8519 20.2448 17.6091 20.1441C17.3663 20.0435 17.1457 19.896 16.96 19.71L16.9 19.65C16.6643 19.4195 16.365 19.2648 16.0406 19.206C15.7162 19.1472 15.3816 19.1869 15.08 19.32C14.7842 19.4468 14.532 19.6572 14.3543 19.9255C14.1766 20.1938 14.0813 20.5082 14.08 20.83V21C14.08 21.5304 13.8693 22.0391 13.4942 22.4142C13.1191 22.7893 12.6104 23 12.08 23C11.5496 23 11.0409 22.7893 10.6658 22.4142C10.2907 22.0391 10.08 21.5304 10.08 21V20.91C10.0723 20.579 9.96512 20.258 9.77251 19.9887C9.5799 19.7194 9.31074 19.5143 9 19.4C8.69838 19.2669 8.36381 19.2272 8.03941 19.286C7.71502 19.3448 7.41568 19.4995 7.18 19.73L7.12 19.79C6.93425 19.976 6.71368 20.1235 6.47088 20.2241C6.22808 20.3248 5.96783 20.3766 5.705 20.3766C5.44217 20.3766 5.18192 20.3248 4.93912 20.2241C4.69632 20.1235 4.47575 19.976 4.29 19.79C4.10405 19.6043 3.95653 19.3837 3.85588 19.1409C3.75523 18.8981 3.70343 18.6378 3.70343 18.375C3.70343 18.1122 3.75523 17.8519 3.85588 17.6091C3.95653 17.3663 4.10405 17.1457 4.29 16.96L4.35 16.9C4.58054 16.6643 4.73519 16.365 4.794 16.0406C4.85282 15.7162 4.81312 15.3816 4.68 15.08C4.55324 14.7842 4.34276 14.532 4.07447 14.3543C3.80618 14.1766 3.49179 14.0813 3.17 14.08H3C2.46957 14.08 1.96086 13.8693 1.58579 13.4942C1.21071 13.1191 1 12.6104 1 12.08C1 11.5496 1.21071 11.0409 1.58579 10.6658C1.96086 10.2907 2.46957 10.08 3 10.08H3.09C3.42099 10.0723 3.742 9.96512 4.0113 9.77251C4.28059 9.5799 4.48572 9.31074 4.6 9C4.73312 8.69838 4.77282 8.36381 4.714 8.03941C4.65519 7.71502 4.50054 7.41568 4.27 7.18L4.21 7.12C4.02405 6.93425 3.87653 6.71368 3.77588 6.47088C3.67523 6.22808 3.62343 5.96783 3.62343 5.705C3.62343 5.44217 3.67523 5.18192 3.77588 4.93912C3.87653 4.69632 4.02405 4.47575 4.21 4.29C4.39575 4.10405 4.61632 3.95653 4.85912 3.85588C5.10192 3.75523 5.36217 3.70343 5.625 3.70343C5.88783 3.70343 6.14808 3.75523 6.39088 3.85588C6.63368 3.95653 6.85425 4.10405 7.04 4.29L7.1 4.35C7.33568 4.58054 7.63502 4.73519 7.95941 4.794C8.28381 4.85282 8.61838 4.81312 8.92 4.68H9C9.29577 4.55324 9.54802 4.34276 9.72569 4.07447C9.90337 3.80618 9.99872 3.49179 10 3.17V3C10 2.46957 10.2107 1.96086 10.5858 1.58579C10.9609 1.21071 11.4696 1 12 1C12.5304 1 13.0391 1.21071 13.4142 1.58579C13.7893 1.96086 14 2.46957 14 3V3.09C14.0013 3.41179 14.0966 3.72618 14.2743 3.99447C14.452 4.26276 14.7042 4.47324 15 4.6C15.3016 4.73312 15.6362 4.77282 15.9606 4.714C16.285 4.65519 16.5843 4.50054 16.82 4.27L16.88 4.21C17.0657 4.02405 17.2863 3.87653 17.5291 3.77588C17.7719 3.67523 18.0322 3.62343 18.295 3.62343C18.5578 3.62343 18.8181 3.67523 19.0609 3.77588C19.3037 3.87653 19.5243 4.02405 19.71 4.21C19.896 4.39575 20.0435 4.61632 20.1441 4.85912C20.2448 5.10192 20.2966 5.36217 20.2966 5.625C20.2966 5.88783 20.2448 6.14808 20.1441 6.39088C20.0435 6.63368 19.896 6.85425 19.71 7.04L19.65 7.1C19.4195 7.33568 19.2648 7.63502 19.206 7.95941C19.1472 8.28381 19.1869 8.61838 19.32 8.92V9C19.4468 9.29577 19.6572 9.54802 19.9255 9.72569C20.1938 9.90337 20.5082 9.99872 20.83 10H21C21.5304 10 22.0391 10.2107 22.4142 10.5858C22.7893 10.9609 23 11.4696 23 12C23 12.5304 22.7893 13.0391 22.4142 13.4142C22.0391 13.7893 21.5304 14 21 14H20.91C20.5882 14.0013 20.2738 14.0966 20.0055 14.2743C19.7372 14.452 19.5268 14.7042 19.4 15Z" stroke="#42a5f5" stroke-width="1.5"></path>
+            </svg>
+          </div>
+          <!-- Text -->
+          <div class="action-text">
+            <div class="action-title">Tăng Tốc Kết Nối Mạng</div>
+            <div class="action-desc">Ưu tiên băng thông game, tối ưu gói tin UDP, giảm ping xuống mức thấp nhất có thể.</div>
+          </div>
+          <!-- Action button -->
+          <div class="action-btn" id="actionBtn1" onclick="toggleActionBtn(1)">
+            <span class="action-btn-rocket">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C12 2 6.5 6.5 6.5 13C6.5 16.038 8.462 18.5 12 18.5C15.538 18.5 17.5 16.038 17.5 13C17.5 6.5 12 2 12 2Z" stroke="#42a5f5" stroke-width="1.8" stroke-linejoin="round"></path>
+                <circle cx="12" cy="13" r="2" fill="#42a5f5"></circle>
+                <path d="M8.5 18L6 22" stroke="#42a5f5" stroke-width="1.8" stroke-linecap="round"></path>
+                <path d="M15.5 18L18 22" stroke="#42a5f5" stroke-width="1.8" stroke-linecap="round"></path>
+                <path d="M12 18.5V22" stroke="#42a5f5" stroke-width="1.8" stroke-linecap="round"></path>
+              </svg>
+            </span>
+            <span class="action-btn-check">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 13L9 17L19 7" stroke="#42a5f5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+            <span class="action-btn-label" id="actionBtnLabel1">Kích Hoạt</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    
+    
+    
+    
+
+    
+
+<!-- ═══════════════════════════════════════
+         INJECT ULTRA PLUS v1 BOX
+    ════════════════════════════════════════ -->
+    <div class="inject-box" id="injectBox">
+      <!-- Toggle row -->
+      <div class="inject-row" onclick="toggleInject()">
+        <div class="inject-radio-btn">
+          <!-- Off state: empty circle hint -->
+          <svg class="inject-radio-off" width="12" height="12" viewBox="0 0 12 12" fill="none">
+            <circle cx="6" cy="6" r="4.5" stroke="rgba(255,255,255,0.2)" stroke-width="1.2"></circle>
+          </svg>
+          <!-- On state: glowing dot -->
+          <svg class="inject-radio-on" width="12" height="12" viewBox="0 0 12 12" fill="none">
+            <circle cx="6" cy="6" r="4.5" stroke="#42a5f5" stroke-width="1.2"></circle>
+            <circle cx="6" cy="6" r="2.5" fill="#42a5f5"></circle>
+          </svg>
+        </div>
+        <div class="inject-text">
+          <div class="inject-name">Inject ULTRA PLUS v1</div>
+          <div class="inject-desc">Tiến Trình Tối ưu các loại súng cơ bản </div>
+        </div>
+      </div>
+
+      <!-- Process area (visible when active) -->
+      <div class="inject-process" id="injectProcess">
+        <!-- Spinner row -->
+        <div class="inject-spinner-row">
+          <svg class="inject-spin-svg" id="injectSpinSvg" width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <path d="M12 15C13.6569 15 15 13.6569 15 12C15 10.3431 13.6569 9 12 9C10.3431 9 9 10.3431 9 12C9 13.6569 10.3431 15 12 15Z" stroke="#42a5f5" stroke-width="1.5"></path>
+            <path d="M19.4 15C19.2669 15.3016 19.2272 15.6362 19.286 15.9606C19.3448 16.285 19.4995 16.5843 19.73 16.82L19.79 16.88C19.976 17.0657 20.1235 17.2863 20.2241 17.5291C20.3248 17.7719 20.3766 18.0322 20.3766 18.295C20.3766 18.5578 20.3248 18.8181 20.2241 19.0609C20.1235 19.3037 19.976 19.5243 19.79 19.71C19.6043 19.896 19.3837 20.0435 19.1409 20.1441C18.8981 20.2448 18.6378 20.2966 18.375 20.2966C18.1122 20.2966 17.8519 20.2448 17.6091 20.1441C17.3663 20.0435 17.1457 19.896 16.96 19.71L16.9 19.65C16.6643 19.4195 16.365 19.2648 16.0406 19.206C15.7162 19.1472 15.3816 19.1869 15.08 19.32C14.7842 19.4468 14.532 19.6572 14.3543 19.9255C14.1766 20.1938 14.0813 20.5082 14.08 20.83V21C14.08 21.5304 13.8693 22.0391 13.4942 22.4142C13.1191 22.7893 12.6104 23 12.08 23C11.5496 23 11.0409 22.7893 10.6658 22.4142C10.2907 22.0391 10.08 21.5304 10.08 21V20.91C10.0723 20.579 9.96512 20.258 9.77251 19.9887C9.5799 19.7194 9.31074 19.5143 9 19.4C8.69838 19.2669 8.36381 19.2272 8.03941 19.286C7.71502 19.3448 7.41568 19.4995 7.18 19.73L7.12 19.79C6.93425 19.976 6.71368 20.1235 6.47088 20.2241C6.22808 20.3248 5.96783 20.3766 5.705 20.3766C5.44217 20.3766 5.18192 20.3248 4.93912 20.2241C4.69632 20.1235 4.47575 19.976 4.29 19.79C4.10405 19.6043 3.95653 19.3837 3.85588 19.1409C3.75523 18.8981 3.70343 18.6378 3.70343 18.375C3.70343 18.1122 3.75523 17.8519 3.85588 17.6091C3.95653 17.3663 4.10405 17.1457 4.29 16.96L4.35 16.9C4.58054 16.6643 4.73519 16.365 4.794 16.0406C4.85282 15.7162 4.81312 15.3816 4.68 15.08C4.55324 14.7842 4.34276 14.532 4.07447 14.3543C3.80618 14.1766 3.49179 14.0813 3.17 14.08H3C2.46957 14.08 1.96086 13.8693 1.58579 13.4942C1.21071 13.1191 1 12.6104 1 12.08C1 11.5496 1.21071 11.0409 1.58579 10.6658C1.96086 10.2907 2.46957 10.08 3 10.08H3.09C3.42099 10.0723 3.742 9.96512 4.0113 9.77251C4.28059 9.5799 4.48572 9.31074 4.6 9C4.73312 8.69838 4.77282 8.36381 4.714 8.03941C4.65519 7.71502 4.50054 7.41568 4.27 7.18L4.21 7.12C4.02405 6.93425 3.87653 6.71368 3.77588 6.47088C3.67523 6.22808 3.62343 5.96783 3.62343 5.705C3.62343 5.44217 3.67523 5.18192 3.77588 4.93912C3.87653 4.69632 4.02405 4.47575 4.21 4.29C4.39575 4.10405 4.61632 3.95653 4.85912 3.85588C5.10192 3.75523 5.36217 3.70343 5.625 3.70343C5.88783 3.70343 6.14808 3.75523 6.39088 3.85588C6.63368 3.95653 6.85425 4.10405 7.04 4.29L7.1 4.35C7.33568 4.58054 7.63502 4.73519 7.95941 4.794C8.28381 4.85282 8.61838 4.81312 8.92 4.68H9C9.29577 4.55324 9.54802 4.34276 9.72569 4.07447C9.90337 3.80618 9.99872 3.49179 10 3.17V3C10 2.46957 10.2107 1.96086 10.5858 1.58579C10.9609 1.21071 11.4696 1 12 1C12.5304 1 13.0391 1.21071 13.4142 1.58579C13.7893 1.96086 14 2.46957 14 3V3.09C14.0013 3.41179 14.0966 3.72618 14.2743 3.99447C14.452 4.26276 14.7042 4.47324 15 4.6C15.3016 4.73312 15.6362 4.77282 15.9606 4.714C16.285 4.65519 16.5843 4.50054 16.82 4.27L16.88 4.21C17.0657 4.02405 17.2863 3.87653 17.5291 3.77588C17.7719 3.67523 18.0322 3.62343 18.295 3.62343C18.5578 3.62343 18.8181 3.67523 19.0609 3.77588C19.3037 3.87653 19.5243 4.02405 19.71 4.21C19.896 4.39575 20.0435 4.61632 20.1441 4.85912C20.2448 5.10192 20.2966 5.36217 20.2966 5.625C20.2966 5.88783 20.2448 6.14808 20.1441 6.39088C20.0435 6.63368 19.896 6.85425 19.71 7.04L19.65 7.1C19.4195 7.33568 19.2648 7.63502 19.206 7.95941C19.1472 8.28381 19.1869 8.61838 19.32 8.92V9C19.4468 9.29577 19.6572 9.54802 19.9255 9.72569C20.1938 9.90337 20.5082 9.99872 20.83 10H21C21.5304 10 22.0391 10.2107 22.4142 10.5858C22.7893 10.9609 23 11.4696 23 12C23 12.5304 22.7893 13.0391 22.4142 13.4142C22.0391 13.7893 21.5304 14 21 14H20.91C20.5882 14.0013 20.2738 14.0966 20.0055 14.2743C19.7372 14.452 19.5268 14.7042 19.4 15Z" stroke="#42a5f5" stroke-width="1.5"></path>
+          </svg>
+          <span class="inject-spin-label" id="injectSpinLabel">Đang khởi tạo inject…</span>
+        </div>
+
+        <!-- Gun grid -->
+        <div class="inject-guns" id="injectGuns">
+          <!-- 7 guns — rendered by JS -->
+        <div class="gun-slot" id="gunSlot0">
+        <div class="gun-icon-wrap" id="gunWrap0"><i class="fa-solid fa-gun" style="color: #42a5f5; font-size: 20px; filter: drop-shadow(0 0 5px #42a5f5);"></i></div>
+        <div class="gun-name-label">MP40</div></div><div class="gun-slot" id="gunSlot1">
+        <div class="gun-icon-wrap" id="gunWrap1"><i class="fa-solid fa-gun" style="color: #66bb6a; font-size: 20px; filter: drop-shadow(0 0 5px #66bb6a);"></i></div>
+        <div class="gun-name-label">UMP</div></div><div class="gun-slot" id="gunSlot2">
+        <div class="gun-icon-wrap" id="gunWrap2"><i class="fa-solid fa-gun" style="color: #ffa726; font-size: 20px; filter: drop-shadow(0 0 5px #ffa726);"></i></div>
+        <div class="gun-icon-wrap" id="gunWrap3"><i class="fa-solid fa-gun" style="color: #ef5350; font-size: 20px; filter: drop-shadow(0 0 5px #ef5350);"></i></div>
+        <div class="gun-name-label">AK47</div></div><div class="gun-slot" id="gunSlot4">
+        <div class="gun-icon-wrap" id="gunWrap4"><i class="fa-solid fa-gun" style="color: #ab47bc; font-size: 20px; filter: drop-shadow(0 0 5px #ab47bc);"></i></div>
+        <div class="gun-name-label">P90</div></div><div class="gun-slot" id="gunSlot5">
+        <div class="gun-icon-wrap" id="gunWrap5"><i class="fa-solid fa-gun" style="color: #26c6da; font-size: 20px; filter: drop-shadow(0 0 5px #26c6da);"></i></div>
+        <div class="gun-name-label">M1887</div></div><div class="gun-slot" id="gunSlot6">
+        <div class="gun-icon-wrap" id="gunWrap6"><i class="fa-solid fa-gun" style="color: #ffee58; font-size: 20px; filter: drop-shadow(0 0 5px #ffee58);"></i></div>
+        <div class="gun-name-label">M1014</div></div></div>
+
+        <!-- Success message -->
+        <div class="inject-success" id="injectSuccess">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+            <path d="M5 13L9 17L19 7" stroke="#69f0ae" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          Inject thành công — 7/7 modules loaded!
+        </div>
+      </div>
+    </div>
+
+</div> <!-- end appTabNormal -->
+
+<div id="appTabSensi" style="display: none; min-height: 100%; padding-top: 60px; padding-bottom: 20px;">
+  <div style="padding: 15px 20px 10px; border-left: 4px solid #ffb300; margin-bottom: 10px; background: rgba(255,255,255,0.03);">
+    <span style="color: white; font-weight: bold; font-size: 16px; letter-spacing: 1px;">ĐỘ NHẠY</span>
+  </div>
+  <div style="display: flex; flex-direction: column; padding: 0 10px;">
+    <div class="sensi-row">
+      <div class="sensi-label">Nhìn xung quanh</div>
+      <div class="sensi-value">160</div>
+      <div class="sensi-slider-container">
+        <input type="range" min="0" max="200" value="160" class="sensi-slider" style="--val: 80%" oninput="this.parentElement.previousElementSibling.textContent=this.value; this.style.setProperty('--val', (this.value/2) + '%')">
+      </div>
+    </div>
+    <div class="sensi-row">
+      <div class="sensi-label">Red Dot Sight</div>
+      <div class="sensi-value">145</div>
+      <div class="sensi-slider-container">
+        <input type="range" min="0" max="200" value="145" class="sensi-slider" style="--val: 72.5%" oninput="this.parentElement.previousElementSibling.textContent=this.value; this.style.setProperty('--val', (this.value/2) + '%')">
+      </div>
+    </div>
+    <div class="sensi-row">
+      <div class="sensi-label">Ống ngắm 2x</div>
+      <div class="sensi-value">164</div>
+      <div class="sensi-slider-container">
+        <input type="range" min="0" max="200" value="164" class="sensi-slider" style="--val: 82%" oninput="this.parentElement.previousElementSibling.textContent=this.value; this.style.setProperty('--val', (this.value/2) + '%')">
+      </div>
+    </div>
+    <div class="sensi-row">
+      <div class="sensi-label">Ống ngắm 4x</div>
+      <div class="sensi-value">151</div>
+      <div class="sensi-slider-container">
+        <input type="range" min="0" max="200" value="151" class="sensi-slider" style="--val: 75.5%" oninput="this.parentElement.previousElementSibling.textContent=this.value; this.style.setProperty('--val', (this.value/2) + '%')">
+      </div>
+    </div>
+    <div class="sensi-row">
+      <div class="sensi-label">Ống ngắm súng ngắm</div>
+      <div class="sensi-value">100</div>
+      <div class="sensi-slider-container">
+        <input type="range" min="0" max="200" value="100" class="sensi-slider" style="--val: 50%" oninput="this.parentElement.previousElementSibling.textContent=this.value; this.style.setProperty('--val', (this.value/2) + '%')">
+      </div>
+    </div>
+    <div class="sensi-row">
+      <div class="sensi-label">Nhìn</div>
+      <div class="sensi-value">71</div>
+      <div class="sensi-slider-container">
+        <input type="range" min="0" max="200" value="71" class="sensi-slider" style="--val: 35.5%" oninput="this.parentElement.previousElementSibling.textContent=this.value; this.style.setProperty('--val', (this.value/2) + '%')">
+      </div>
+    </div>
+    <button style="width: 100%; padding: 12px; background: rgba(255, 179, 0, 0.15); border: 1px solid rgba(255, 179, 0, 0.3); border-radius: 4px; color: #ffb300; font-weight: bold; margin-top: 15px; cursor: pointer; text-transform: uppercase; font-size: 14px; transition: all 0.3s;" onclick="alert('Đã lưu cấu hình độ nhạy!')" onmouseover="this.style.background='rgba(255, 179, 0, 0.25)'" onmouseout="this.style.background='rgba(255, 179, 0, 0.15)'">LƯU CẤU HÌNH</button>
+  </div>
+</div> <!-- end appTabSensi -->
+
+<div id="appTabVip" style="display: none; min-height: 100%; padding: 60px 15px 20px;">
+  <div id="vipMasterWrapper" style="position: relative;">
+  <!-- Main Blue Container -->
+  <div class="vip-perium-container" style="position: relative; border: 1px solid #6e1919; border-radius: 16px; background: rgba(5, 10, 20, 0.4); box-shadow: 0 0 20px rgba(110, 25, 25, 0.2);">
+    
+    <!-- Header -->
+    <div class="vip-perium-header" style="display: flex; align-items: center; justify-content: space-between; padding: 15px; border-bottom: 1px solid #6e1919;">
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <div style="width: 32px; height: 32px; border-radius: 50%; border: 1px solid #962323; display: flex; align-items: center; justify-content: center; background: rgba(150, 35, 35, 0.2);">
+          <i class="fa-solid fa-rocket" style="color: #ef5350; font-size: 14px;"></i>
+        </div>
+        <div style="color: #ef5350; font-weight: 900; letter-spacing: 1.5px; font-size: 16px;">FUNCTION PERIUMLOCK</div>
+      </div>
+      <div style="background: rgba(150, 35, 35, 0.3); border: 1px solid #962323; color: #ef5350; font-size: 11px; font-weight: bold; padding: 4px 10px; border-radius: 20px; letter-spacing: 1px;">SUPER</div>
+    </div>
+
+    <!-- Features List -->
+    <div class="vip-perium-list" style="padding: 15px; display: flex; flex-direction: column; gap: 12px;">
+      
+      <!-- Item 0 -->
+      <div class="perium-item" id="fRadio0" onclick="toggleFuncRadio(0)">
+        <div class="perium-toggle"><div class="perium-thumb"></div></div>
+        <div class="perium-text">
+          <div class="perium-title">BOOST PERIUM</div>
+          <div class="perium-desc">Boost khung hình cực đỉnh, giảm render load, gameplay mượt mà tối đa.</div>
+        </div>
+        <div class="perium-actions">
+          <span class="perium-status" data-on="BẬT" data-off="TẮT"></span>
+          <div class="perium-icon-box"><i class="fa-solid fa-rocket" style="color: #ef5350;"></i></div>
+        </div>
+      </div>
+
+      <!-- Item 1 -->
+      <div class="perium-item" id="fRadio1" onclick="toggleFuncRadio(1)">
+        <div class="perium-toggle"><div class="perium-thumb"></div></div>
+        <div class="perium-text">
+          <div class="perium-title">FIX LAG</div>
+          <div class="perium-desc">Tối ưu mạng, giảm ping tức thì, loại bỏ lag đột ngột trong trận đấu.</div>
+        </div>
+        <div class="perium-actions">
+          <span class="perium-status" data-on="BẬT" data-off="TẮT"></span>
+          <div class="perium-icon-box"><i class="fa-solid fa-rocket" style="color: #ef5350;"></i></div>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="perium-item" id="fRadio2" onclick="toggleFuncRadio(2)">
+        <div class="perium-toggle"><div class="perium-thumb"></div></div>
+        <div class="perium-text">
+          <div class="perium-title">REG PRO</div>
+          <div class="perium-desc">Hệ thống auto-aim thông minh, khoá mục tiêu cực nhanh, headshot tối đa.</div>
+        </div>
+        <div class="perium-actions">
+          <span class="perium-status" data-on="BẬT" data-off="TẮT"></span>
+          <div class="perium-icon-box" style="border-color: rgba(239,83,80,0.3); background: rgba(239,83,80,0.1);"><i class="fa-solid fa-skull" style="color: #ef5350;"></i></div>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="perium-item" id="fRadio3" onclick="toggleFuncRadio(3)">
+        <div class="perium-toggle"><div class="perium-thumb"></div></div>
+        <div class="perium-text">
+          <div class="perium-title">EXTRACLY</div>
+          <div class="perium-desc">Khi kéo tâm tỉ lệ ghim đầu sẽ càng tăng, chơi càng lâu aim càng ghim mạnh.</div>
+        </div>
+        <div class="perium-actions">
+          <span class="perium-status" data-on="BẬT" data-off="TẮT"></span>
+          <div class="perium-icon-box" style="border-color: rgba(239,83,80,0.3); background: rgba(239,83,80,0.1);"><i class="fa-solid fa-skull" style="color: #ef5350;"></i></div>
+        </div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="perium-item" id="fRadio4" onclick="toggleFuncRadio(4)">
+        <div class="perium-toggle"><div class="perium-thumb"></div></div>
+        <div class="perium-text">
+          <div class="perium-title">SENSI PRIME</div>
+          <div class="perium-desc">Cảm biến nhạy màn hình trở nên nhanh chóng hơn khi kéo tâm.</div>
+        </div>
+        <div class="perium-actions">
+          <span class="perium-status" data-on="BẬT" data-off="TẮT"></span>
+          <div class="perium-icon-box" style="border-color: rgba(239,83,80,0.3); background: rgba(239,83,80,0.1);"><i class="fa-solid fa-skull" style="color: #ef5350;"></i></div>
+        </div>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="perium-item" id="fRadio5" onclick="toggleFuncRadio(5)">
+        <div class="perium-toggle"><div class="perium-thumb"></div></div>
+        <div class="perium-text">
+          <div class="perium-title">RECOIL CHECK</div>
+          <div class="perium-desc">Giảm thiểu rung tâm khi kéo tâm, hiệu quả nhanh chóng.</div>
+        </div>
+        <div class="perium-actions">
+          <span class="perium-status" data-on="BẬT" data-off="TẮT"></span>
+          <div class="perium-icon-box" style="border-color: rgba(239,83,80,0.3); background: rgba(239,83,80,0.1);"><i class="fa-solid fa-skull" style="color: #ef5350;"></i></div>
+        </div>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="perium-item" id="fRadio6" onclick="toggleFuncRadio(6)">
+        <div class="perium-toggle"><div class="perium-thumb"></div></div>
+        <div class="perium-text">
+          <div class="perium-title">PLUS ULTRA VIP</div>
+          <div class="perium-desc">Hỗ trợ tỉ lệ kéo tâm súng và di chuyển theo địch cực mạnh.</div>
+        </div>
+        <div class="perium-actions">
+          <span class="perium-status" data-on="BẬT" data-off="TẮT"></span>
+          <div class="perium-icon-box" style="border-color: rgba(239,83,80,0.3); background: rgba(239,83,80,0.1);"><i class="fa-solid fa-skull" style="color: #ef5350;"></i></div>
+        </div>
+      </div>
+
+    </div>
+    </div>
+
+  <!-- Console Log Box (outside lock screen) -->
+  <div style="margin-top: 15px; border: 1px solid #6e1919; border-radius: 10px; background: rgba(5, 10, 20, 0.8); overflow: hidden;">
+    <div style="display: flex; align-items: center; justify-content: space-between; padding: 10px 15px; border-bottom: 1px solid #6e1919; background: rgba(10, 20, 35, 0.5);">
+      <div style="display: flex; align-items: center; gap: 6px;">
+        <div style="width: 10px; height: 10px; border-radius: 50%; background: #ef5350;"></div>
+        <div style="width: 10px; height: 10px; border-radius: 50%; background: #ffb300;"></div>
+        <div style="width: 10px; height: 10px; border-radius: 50%; background: #66bb6a;"></div>
+        <div style="color: #ef5350; font-family: monospace; font-weight: bold; font-size: 12px; margin-left: 10px; letter-spacing: 1px;">CHEAT ENGINE V2.4 — LOG OUTPUT</div>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px;">
+        <i class="fa-solid fa-terminal" style="color: #e57373; font-size: 12px;"></i>
+        <div style="width: 8px; height: 8px; border-radius: 50%; background: #e57373;"></div>
+      </div>
+    </div>
+    <div id="vipConsoleLogBox" style="padding: 15px; font-family: monospace; font-size: 12px; color: #5c6b73; height: 120px; overflow-y: auto; display: flex; flex-direction: column; scroll-behavior: smooth;">
+      <div style="margin-bottom: 6px;"><span style="color: #ef5350;">>_</span> // Bật chức năng để khởi động module...</div>
+    </div>
+  <!-- Lock Screen Overlay -->
+    <div id="vipLockedScreen" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 50; display: flex; flex-direction: column; align-items: center; justify-content: center; background: rgba(5, 10, 20, 0.65); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-radius: 16px; transition: opacity 0.4s ease, visibility 0.4s ease; padding: 20px;">
+      <i class="fa-solid fa-lock" style="font-size: 40px; color: #ef5350; margin-bottom: 20px; filter: drop-shadow(0 0 10px rgba(239, 83, 80, 0.6));"></i>
+      <div style="color: #ef5350; font-weight: 900; font-size: 20px; margin-bottom: 10px; letter-spacing: 1px; text-shadow: 0 0 10px rgba(239, 83, 80, 0.4);">FUNCTION PERIUMLOCK</div>
+      <div style="color: #ffcdd2; font-size: 14px; margin-bottom: 25px; line-height: 1.5; text-align: center;">Yêu cầu mã Key VIP để mở khóa<br>hệ thống chức năng SUPER.</div>
+      
+      <div style="width: 100%; max-width: 280px; position: relative; margin-bottom: 15px;">
+        <i class="fa-solid fa-key" style="position: absolute; left: 15px; top: 50%; transform: translateY(-50%); color: #ef5350; font-size: 16px;"></i>
+        <input id="vipSectionKeyTab" type="text" placeholder="Nhập Key VIP..." style="width: 100%; box-sizing: border-box; padding: 14px 15px 14px 45px; border-radius: 10px; border: 1px solid #6e1919; background: rgba(10, 20, 35, 0.8); color: #fff; outline: none; font-size: 15px; font-family: monospace;">
+      </div>
+      
+      <button onclick="unlockVipTab()" style="width: 100%; max-width: 280px; padding: 14px; background: linear-gradient(135deg, #d32f2f, #b71c1c); border: 1px solid #e53935; border-radius: 10px; color: white; font-weight: bold; font-size: 15px; margin-bottom: 12px; cursor: pointer; text-transform: uppercase; box-shadow: 0 4px 15px rgba(25, 118, 210, 0.4); letter-spacing: 1px;">Xác Nhận</button>
+      
+      <button onclick="window.open(window.location.origin + '/store-vip.html', '_system')" style="width: 100%; max-width: 280px; padding: 12px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 10px; color: white; font-size: 13px; cursor: pointer; transition: background 0.3s;">Nhận Key VIP</button>
+      
+      <div id="vipTabMsg" style="color: #ff5252; font-size: 13px; margin-top: 15px; display: none; font-weight: bold;">Key không hợp lệ!</div>
+    </div>
+</div><!-- end vipMasterWrapper -->
+</div>
+
+</div> <!-- end appTabVip -->
+
+</div>
+</div>
+
+<!-- ══════════════════ SCRIPT ══════════════════ -->
+<script src="./kimson_files/script.js?v=1785334801256"></script>
+
+<!-- ══════════════════ FUNC TOP MODAL (slides from top) ══════════════════ -->
+<div class="func-top-modal-overlay" id="funcTopModalOverlay">
+  <div class="func-top-modal" id="funcTopModal">
+    <div class="func-top-modal-inner">
+      <!-- Icon: gear or checkmark -->
+      <div class="func-top-modal-icon-wrap">
+        <!-- Gear (default) -->
+        <svg class="ftm-gear" id="ftmGear" width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M12 15C13.6569 15 15 13.6569 15 12C15 10.3431 13.6569 9 12 9C10.3431 9 9 10.3431 9 12C9 13.6569 10.3431 15 12 15Z" stroke="#42a5f5" stroke-width="1.5"></path>
+          <path d="M19.4 15C19.2669 15.3016 19.2272 15.6362 19.286 15.9606C19.3448 16.285 19.4995 16.5843 19.73 16.82L19.79 16.88C19.976 17.0657 20.1235 17.2863 20.2241 17.5291C20.3248 17.7719 20.3766 18.0322 20.3766 18.295C20.3766 18.5578 20.3248 18.8181 20.2241 19.0609C20.1235 19.3037 19.976 19.5243 19.79 19.71C19.6043 19.896 19.3837 20.0435 19.1409 20.1441C18.8981 20.2448 18.6378 20.2966 18.375 20.2966C18.1122 20.2966 17.8519 20.2448 17.6091 20.1441C17.3663 20.0435 17.1457 19.896 16.96 19.71L16.9 19.65C16.6643 19.4195 16.365 19.2648 16.0406 19.206C15.7162 19.1472 15.3816 19.1869 15.08 19.32C14.7842 19.4468 14.532 19.6572 14.3543 19.9255C14.1766 20.1938 14.0813 20.5082 14.08 20.83V21C14.08 21.5304 13.8693 22.0391 13.4942 22.4142C13.1191 22.7893 12.6104 23 12.08 23C11.5496 23 11.0409 22.7893 10.6658 22.4142C10.2907 22.0391 10.08 21.5304 10.08 21V20.91C10.0723 20.579 9.96512 20.258 9.77251 19.9887C9.5799 19.7194 9.31074 19.5143 9 19.4C8.69838 19.2669 8.36381 19.2272 8.03941 19.286C7.71502 19.3448 7.41568 19.4995 7.18 19.73L7.12 19.79C6.93425 19.976 6.71368 20.1235 6.47088 20.2241C6.22808 20.3248 5.96783 20.3766 5.705 20.3766C5.44217 20.3766 5.18192 20.3248 4.93912 20.2241C4.69632 20.1235 4.47575 19.976 4.29 19.79C4.10405 19.6043 3.95653 19.3837 3.85588 19.1409C3.75523 18.8981 3.70343 18.6378 3.70343 18.375C3.70343 18.1122 3.75523 17.8519 3.85588 17.6091C3.95653 17.3663 4.10405 17.1457 4.29 16.96L4.35 16.9C4.58054 16.6643 4.73519 16.365 4.794 16.0406C4.85282 15.7162 4.81312 15.3816 4.68 15.08C4.55324 14.7842 4.34276 14.532 4.07447 14.3543C3.80618 14.1766 3.49179 14.0813 3.17 14.08H3C2.46957 14.08 1.96086 13.8693 1.58579 13.4942C1.21071 13.1191 1 12.6104 1 12.08C1 11.5496 1.21071 11.0409 1.58579 10.6658C1.96086 10.2907 2.46957 10.08 3 10.08H3.09C3.42099 10.0723 3.742 9.96512 4.0113 9.77251C4.28059 9.5799 4.48572 9.31074 4.6 9C4.73312 8.69838 4.77282 8.36381 4.714 8.03941C4.65519 7.71502 4.50054 7.41568 4.27 7.18L4.21 7.12C4.02405 6.93425 3.87653 6.71368 3.77588 6.47088C3.67523 6.22808 3.62343 5.96783 3.62343 5.705C3.62343 5.44217 3.67523 5.18192 3.77588 4.93912C3.87653 4.69632 4.02405 4.47575 4.21 4.29C4.39575 4.10405 4.61632 3.95653 4.85912 3.85588C5.10192 3.75523 5.36217 3.70343 5.625 3.70343C5.88783 3.70343 6.14808 3.75523 6.39088 3.85588C6.63368 3.95653 6.85425 4.10405 7.04 4.29L7.1 4.35C7.33568 4.58054 7.63502 4.73519 7.95941 4.794C8.28381 4.85282 8.61838 4.81312 8.92 4.68H9C9.29577 4.55324 9.54802 4.34276 9.72569 4.07447C9.90337 3.80618 9.99872 3.49179 10 3.17V3C10 2.46957 10.2107 1.96086 10.5858 1.58579C10.9609 1.21071 11.4696 1 12 1C12.5304 1 13.0391 1.21071 13.4142 1.58579C13.7893 1.96086 14 2.46957 14 3V3.09C14.0013 3.41179 14.0966 3.72618 14.2743 3.99447C14.452 4.26276 14.7042 4.47324 15 4.6C15.3016 4.73312 15.6362 4.77282 15.9606 4.714C16.285 4.65519 16.5843 4.50054 16.82 4.27L16.88 4.21C17.0657 4.02405 17.2863 3.87653 17.5291 3.77588C17.7719 3.67523 18.0322 3.62343 18.295 3.62343C18.5578 3.62343 18.8181 3.67523 19.0609 3.77588C19.3037 3.87653 19.5243 4.02405 19.71 4.21C19.896 4.39575 20.0435 4.61632 20.1441 4.85912C20.2448 5.10192 20.2966 5.36217 20.2966 5.625C20.2966 5.88783 20.2448 6.14808 20.1441 6.39088C20.0435 6.63368 19.896 6.85425 19.71 7.04L19.65 7.1C19.4195 7.33568 19.2648 7.63502 19.206 7.95941C19.1472 8.28381 19.1869 8.61838 19.32 8.92V9C19.4468 9.29577 19.6572 9.54802 19.9255 9.72569C20.1938 9.90337 20.5082 9.99872 20.83 10H21C21.5304 10 22.0391 10.2107 22.4142 10.5858C22.7893 10.9609 23 11.4696 23 12C23 12.5304 22.7893 13.0391 22.4142 13.4142C22.0391 13.7893 21.5304 14 21 14H20.91C20.5882 14.0013 20.2738 14.0966 20.0055 14.2743C19.7372 14.452 19.5268 14.7042 19.4 15Z" stroke="#42a5f5" stroke-width="1.5"></path>
+        </svg>
+        <!-- Checkmark (success) -->
+        <svg class="ftm-check" id="ftmCheck" width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="9" stroke="#42a5f5" stroke-width="1.5"></circle>
+          <path d="M7.5 12.5L10.5 15.5L16.5 9" stroke="#42a5f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </div>
+      <div class="func-top-modal-text" id="ftmLabel">Đang kích hoạt module…</div>
+      <div class="func-top-modal-sub" id="ftmSub">Vui lòng chờ trong giây lát…</div>
+      <div class="func-top-modal-bar">
+        <div class="func-top-modal-bar-fill" id="ftmBarFill"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<div id="appTabInject" style="display: none; min-height: 100%; padding: 60px 15px 20px;">
+  <div class="app-page-title" style="margin-top: 10px; margin-bottom: 20px; text-align: center;">INJECT GAME</div>
+  
+  
+    <!-- ═══════════════════════════════════════
+         GAME PICKER BOX
+    ════════════════════════════════════════ -->
+    <div class="game-picker-box" id="gamePickerBox">
+      <!-- Corner stamp -->
+      <div class="gp-stamp"></div>
+
+      <!-- Circular button: + icon or selected game logo -->
+      <div class="gp-circle-btn" id="gpCircleBtn" onclick="openGameModal()">
+        <!-- Plus icon (default) -->
+        <svg class="gp-plus-svg" width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <line x1="13" y1="4" x2="13" y2="22" stroke="#42a5f5" stroke-width="2.2" stroke-linecap="round"></line>
+          <line x1="4" y1="13" x2="22" y2="13" stroke="#42a5f5" stroke-width="2.2" stroke-linecap="round"></line>
+        </svg>
+        <!-- Selected game icon (hidden by default) -->
+        <img class="gp-selected-img" id="gpSelectedImg" src="https://kimson.vip/" alt="">
+      </div>
+
+      <!-- Label -->
+      <div class="gp-label" id="gpLabel">Chọn Game</div>
+
+      <!-- Info bar (shown after selection) -->
+      <div class="gp-info-bar" id="gpInfoBar">
+        <img class="gp-info-img" id="gpInfoImg" src="https://kimson.vip/" alt="">
+        <div class="gp-info-text">
+          <div class="gp-info-name" id="gpInfoName">—</div>
+          <div class="gp-info-status">
+            <div class="gp-info-dot"></div>
+            <span id="gpInfoStatus">Đang Hoạt Động</span>
+          </div>
+        </div>
+        <div class="gp-info-version" id="gpInfoVersion"></div>
+      </div>
+    </div>
+
+  
+  <!-- Nút Inject -->
+  <button id="btnEnterGame" style="width: 100%; margin-top: 25px; padding: 15px; background: linear-gradient(135deg, #ef5350, #b71c1c); color: white; border: none; border-radius: 12px; font-weight: 900; font-size: 16px; letter-spacing: 1px; box-shadow: 0 5px 20px rgba(239, 83, 80, 0.4); display: flex; align-items: center; justify-content: center; gap: 10px; cursor: pointer; transition: transform 0.2s, box-shadow 0.2s;" onclick="enterGame()">
+    <i class="fa-solid fa-power-off" style="font-size: 20px;"></i> INJECT MODULES
+  </button>
+  
+  <div style="text-align: center; margin-top: 15px; color: rgba(255,255,255,0.4); font-size: 12px;">
+    Vui lòng chọn game và nhấn Inject để bắt đầu.
+  </div>
+</div> <!-- end appTabInject -->
+
+
+
+<!-- Platform Selection Modal -->
+<div class="platform-modal-overlay" id="platformModalOverlay" style="display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.85); backdrop-filter: blur(5px); z-index: 100000; align-items: center; justify-content: center;">
+  <div class="platform-modal" style="background: rgba(10, 20, 35, 0.95); border: 1px solid #ef5350; border-radius: 16px; width: 90%; max-width: 340px; padding: 25px; text-align: center; box-shadow: 0 10px 40px rgba(0,0,0,0.8);">
+    <div style="color: white; font-size: 20px; font-weight: 900; margin-bottom: 10px; letter-spacing: 1px;">CHỌN THIẾT BỊ</div>
+    <div style="color: #aaa; font-size: 14px; margin-bottom: 25px;">Vui lòng chọn hệ điều hành của bạn để Inject.</div>
+    <div style="display: flex; gap: 15px; justify-content: center;">
+      <!-- Android -->
+      <div style="flex: 1; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 20px 10px; cursor: pointer; transition: 0.3s;" onclick="selectPlatform('android')" onmouseover="this.style.background='rgba(164, 198, 57, 0.15)'; this.style.borderColor='#a4c639';" onmouseout="this.style.background='rgba(255,255,255,0.05)'; this.style.borderColor='rgba(255,255,255,0.1)';">
+        <i class="fa-brands fa-android" style="font-size: 40px; color: #a4c639; margin-bottom: 10px; filter: drop-shadow(0 0 8px rgba(164,198,57,0.5));"></i>
+        <div style="color: white; font-weight: bold; font-size: 15px;">Android</div>
+      </div>
+      <!-- iOS -->
+      <div style="flex: 1; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 20px 10px; cursor: pointer; transition: 0.3s;" onclick="selectPlatform('ios')" onmouseover="this.style.background='rgba(255, 255, 255, 0.15)'; this.style.borderColor='#fff';" onmouseout="this.style.background='rgba(255,255,255,0.05)'; this.style.borderColor='rgba(255,255,255,0.1)';">
+        <i class="fa-brands fa-apple" style="font-size: 40px; color: #fff; margin-bottom: 10px; filter: drop-shadow(0 0 8px rgba(255,255,255,0.5));"></i>
+        <div style="color: white; font-weight: bold; font-size: 15px;">iOS</div>
+      </div>
+    </div>
+    <button onclick="document.getElementById('platformModalOverlay').style.display='none'" style="margin-top: 25px; padding: 10px 20px; background: none; border: none; color: #888; cursor: pointer; font-size: 14px; text-transform: uppercase; letter-spacing: 1px;">Hủy / Đóng</button>
+  </div>
+</div>
+
+<!-- ══════════════════ GAME PICKER MODAL (fixed overlay) ══════════════════ -->
+<div class="gp-modal-overlay" id="gpModalOverlay" onclick="handleModalOverlayClick(event)">
+  <div class="gp-modal" id="gpModal">
+    <canvas class="gp-modal-canvas" id="gpModalCanvas"></canvas>
+    <div class="gp-modal-inner">
+
+      <!-- Header -->
+      <div class="gp-modal-header">
+        <div>
+          <div class="gp-modal-title">CHỌN GAME</div>
+          <div class="gp-modal-subtitle">Chọn phiên bản game để kích hoạt</div>
+        </div>
+        <div class="gp-modal-close" onclick="closeGameModal()">✕</div>
+      </div>
+
+      <!-- Game option 1: Free Fire MAX -->
+      <div class="gp-game-option" onclick="selectGame(0)">
+        <div class="gp-game-opt-icon-wrap">
+          <img class="gp-game-opt-icon" src="./kimson_files/S3RRXsHreVPL1zAtB00lQQGmkxYBPT9VCMB5X_wYIXCRHXqBhWPOKI3TlSlhTBhJDA=w96-h96-rw" alt="Free Fire MAX" onerror="this.style.display=&#39;none&#39;" style="display: none;">
+        </div>
+        <div class="gp-game-opt-text">
+          <div class="gp-game-opt-name">Free Fire MAX</div>
+          <div class="gp-game-opt-desc">Đồ họa Ultra HD, hiệu ứng cao cấp</div>
+          <div class="gp-game-opt-badge">MAX ULTRA</div>
+        </div>
+        <div class="gp-game-opt-arrow">
+          <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
+            <path d="M3 5H7M7 5L5 3M7 5L5 7" stroke="#fca5a5" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Game option 2: Free Fire -->
+      <div class="gp-game-option" onclick="selectGame(1)">
+        <div class="gp-game-opt-icon-wrap">
+          <img class="gp-game-opt-icon" src="./kimson_files/WWcssdzTp4BDNkHFAh5KFM5ENLmW0T9aIFpNtvsGa2RfZxrBiT1cGCe2XPHJm5nY8g=w96-h96-rw" alt="Free Fire" onerror="this.style.display=&#39;none&#39;" style="display: none;">
+        </div>
+        <div class="gp-game-opt-text">
+          <div class="gp-game-opt-name">Free Fire</div>
+          <div class="gp-game-opt-desc">Phiên bản chuẩn, tương thích rộng rãi</div>
+          <div class="gp-game-opt-badge">STANDARD</div>
+        </div>
+        <div class="gp-game-opt-arrow">
+          <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
+            <path d="M3 5H7M7 5L5 3M7 5L5 7" stroke="#fca5a5" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- BOTTOM NAVIGATION -->
+<div class="app-bottom-nav" id="appBottomNav" style="display: none;">
+  <div class="app-nav-item active-normal" id="navBtnNormal" onclick="switchAppTab('normal')">
+    <i class="fa-solid fa-gamepad"></i>
+    <span>Thường</span>
+  </div>
+  <div class="app-nav-item" id="navBtnSensi" onclick="switchAppTab('sensi')">
+    <i class="fa-solid fa-crosshairs"></i>
+    <span>Độ Nhạy</span>
+  </div>
+  
+  <div class="app-nav-item" id="navBtnInject" onclick="switchAppTab('inject')">
+    <i class="fa-solid fa-power-off"></i>
+    <span>Inject</span>
+  </div>
+    <div class="app-nav-item" id="navBtnVip" onclick="switchAppTab('vip')">
+    <i class="fa-solid fa-crown"></i>
+    <span>V.I.P</span>
+  </div>
+</div>
+</div>
+
+</body></html>
+<!-- V2 Cache Buster -->

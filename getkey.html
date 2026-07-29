@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nhận Key Thành Công - ULTRA PLUS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * { box-sizing: border-box; font-family: 'Inter', sans-serif; }
+    body {
+      margin: 0; padding: 0; 
+      background: #050505; color: #fff;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      min-height: 100vh;
+    }
+    .container {
+      background: rgba(20, 20, 25, 0.95);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 30px;
+      width: 90%;
+      max-width: 400px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+    .icon {
+      font-size: 48px;
+      color: #00e6b4;
+      margin-bottom: 20px;
+      filter: drop-shadow(0 0 15px rgba(0,230,180,0.4));
+    }
+    h2 { margin: 0 0 10px; font-weight: 800; font-size: 22px; }
+    p { margin: 0 0 25px; color: #aaa; font-size: 14px; line-height: 1.5; }
+    
+    .key-box {
+      background: #000;
+      border: 1px dashed rgba(255,255,255,0.2);
+      padding: 15px;
+      border-radius: 8px;
+      font-family: monospace;
+      font-size: 18px;
+      color: #fff;
+      margin-bottom: 20px;
+      word-break: break-all;
+      letter-spacing: 1px;
+    }
+    
+    button {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+      margin-bottom: 12px;
+      transition: transform 0.1s;
+    }
+    button:active { transform: scale(0.97); }
+    
+    .btn-copy {
+      background: linear-gradient(135deg, #0d47a1, #1976d2);
+      color: #fff;
+      box-shadow: 0 4px 15px rgba(13,71,161,0.3);
+    }
+    .btn-back {
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <i class="fa-solid fa-circle-check icon"></i>
+    <h2>Lấy Key Thành Công!</h2>
+    <p>Bạn đã vượt qua các bước xác minh thành công. Vui lòng sao chép mã Key bên dưới để đăng nhập vào ứng dụng.</p>
+    
+    <div class="key-box" id="keyDisplay">Đang tải key...</div>
+    
+    <button class="btn-copy" onclick="copyKey()" id="copyBtn">
+      <i class="fa-solid fa-copy"></i> Sao chép Key
+    </button>
+    <button class="btn-back" onclick="goBack()">
+      <i class="fa-solid fa-house"></i> Quay lại ứng dụng
+    </button>
+  </div>
+
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const key = urlParams.get('received_key');
+    const keyDisplay = document.getElementById('keyDisplay');
+    
+    if (key) {
+      keyDisplay.textContent = key;
+    } else {
+      keyDisplay.textContent = "Không tìm thấy Key!";
+      keyDisplay.style.color = "#ef5350";
+    }
+
+    function copyKey() {
+      if (!key) return;
+      navigator.clipboard.writeText(key).then(() => {
+        const btn = document.getElementById('copyBtn');
+        btn.innerHTML = '<i class="fa-solid fa-check"></i> Đã sao chép!';
+        btn.style.background = 'linear-gradient(135deg, #00e6b4, #00b386)';
+        btn.style.color = '#000';
+        setTimeout(() => {
+          btn.innerHTML = '<i class="fa-solid fa-copy"></i> Sao chép Key';
+          btn.style.background = 'linear-gradient(135deg, #0d47a1, #1976d2)';
+          btn.style.color = '#fff';
+        }, 2000);
+      });
+    }
+
+    function goBack() {
+      // Return to origin (app home)
+      window.location.href = window.location.origin + window.location.pathname.replace('/getkey.html', '');
+    }
+  </script>
+</body>
+</html>
