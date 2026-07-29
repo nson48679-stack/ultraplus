@@ -49,10 +49,7 @@ window.onerror = function(m, s, l, c, e) { if (m.includes("ResizeObserver")) ret
 
   function openLink4mKey() {
     const key = generate8HourKey();
-    let destUrl = window.location.origin + "/getkey.html";
-    if (!destUrl.startsWith('http')) {
-      destUrl = 'https://kimson.vip/getkey.html';
-    }
+    let destUrl = "https://ultraplus.pages.dev/getkey.html";
     destUrl += "?received_key=" + key;
     const link4mUrl = "https://link4m.co/st?api=6a3f0b20e89cf358f4731e4d&url=" + encodeURIComponent(destUrl);
     window.open(link4mUrl, "_system");
@@ -60,10 +57,7 @@ window.onerror = function(m, s, l, c, e) { if (m.includes("ResizeObserver")) ret
 
   function openLink4mVipKey() {
     const key = generateVipKey();
-    let destUrl = window.location.origin + "/getkey.html";
-    if (!destUrl.startsWith('http')) {
-      destUrl = 'https://kimson.vip/getkey.html';
-    }
+    let destUrl = "https://ultraplus.pages.dev/getkey.html";
     destUrl += "?received_key=" + key;
     const link4mUrl = "https://link4m.co/st?api=6a3f0b20e89cf358f4731e4d&url=" + encodeURIComponent(destUrl);
     window.open(link4mUrl, "_system");
