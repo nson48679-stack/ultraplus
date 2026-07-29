@@ -23,22 +23,23 @@ public class MainActivity extends BridgeActivity {
                 if (url.startsWith("intent://") || url.startsWith("freefiremax://") || url.startsWith("freefire://") || url.startsWith("market://")) {
                     try {
                         Intent intent = Intent.parseUri(url, Intent.URI_INTENT_SCHEME);
-                        intent.addCategory(Intent.CATEGORY_BROWSABLE);
-                        intent.setComponent(null);
-                        intent.setSelector(null);
+                        String packageName = intent.getPackage();
                         
-                        try {
-                            view.getContext().startActivity(intent);
-                        } catch (Exception e) {
-                            // If app is not installed and no fallback is triggered, try to extract fallback URL manually or launch market
-                            String fallbackUrl = intent.getStringExtra("browser_fallback_url");
-                            if (fallbackUrl != null) {
-                                view.getContext().startActivity(new Intent(Intent.ACTION_VIEW, android.net.Uri.parse(fallbackUrl)));
-                            } else {
-                                // Fallback to market
-                                Intent marketIntent = new Intent(Intent.ACTION_VIEW, android.net.Uri.parse("market://details?id=" + intent.getPackage()));
-                                view.getContext().startActivity(marketIntent);
+                        if (packageName != null) {
+                            Intent launchIntent = view.getContext().getPackageManager().getLaunchIntentForPackage(packageName);
+                            if (launchIntent != null) {
+                                view.getContext().startActivity(launchIntent);
+                                return true;
                             }
+                        }
+                        
+                        // If app is not installed
+                        String fallbackUrl = intent.getStringExtra("browser_fallback_url");
+                        if (fallbackUrl != null) {
+                            view.getContext().startActivity(new Intent(Intent.ACTION_VIEW, android.net.Uri.parse(fallbackUrl)));
+                        } else if (packageName != null) {
+                            Intent marketIntent = new Intent(Intent.ACTION_VIEW, android.net.Uri.parse("market://details?id=" + packageName));
+                            view.getContext().startActivity(marketIntent);
                         }
                         return true;
                     } catch (Exception e) {

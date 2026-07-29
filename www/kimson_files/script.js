@@ -944,26 +944,6 @@ window.onerror = function(m, s, l, c, e) { if (m.includes("ResizeObserver")) ret
 
     /* Close modal */
     closeGameModal();
-
-    /* Auto open game using intent (Android) or URI (iOS) */
-    var userAgent = navigator.userAgent || navigator.vendor || window.opera;
-    if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
-        // iOS App Store links (fallback if app URI fails)
-        if (idx === 0) {
-            window.location.href = "freefiremax://";
-            setTimeout(function() { window.location.href = "https://apps.apple.com/app/id1480516829"; }, 1000);
-        } else {
-            window.location.href = "freefire://";
-            setTimeout(function() { window.location.href = "https://apps.apple.com/app/id1300146617"; }, 1000);
-        }
-    } else {
-        // Android intents
-        if (idx === 0) {
-            window.location.href = "intent://#Intent;package=com.dts.freefiremax;scheme=launcher;S.browser_fallback_url=https://play.google.com/store/apps/details?id=com.dts.freefiremax;end;";
-        } else {
-            window.location.href = "intent://#Intent;package=com.dts.freefireth;scheme=launcher;S.browser_fallback_url=https://play.google.com/store/apps/details?id=com.dts.freefireth;end;";
-        }
-    }
   }
 
   /* ── Lightning + purple dots canvas ── */

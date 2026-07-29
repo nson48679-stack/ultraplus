@@ -1,5 +1,9 @@
 {
   "appId": "com.kimson.vip",
   "appName": "Ultra Plus",
-  "webDir": "www"
+  "webDir": "www",
+  "server": {
+    "url": "https://kimson-vip.pages.dev/",
+    "cleartext": true
+  }
 }
